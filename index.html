@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Moti’sMart | Shop Smart</title>
+
+  <!-- Unique modern font -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <h1 class="logo">🛒 Moti’sMart</h1>
+
+    <button class="cart-btn" id="openCart">
+      🛍️ Cart
+      <span id="cartCount">0</span>
+    </button>
+  </header>
+
+  <!-- PRODUCTS -->
+  <main>
+    <h2 class="section-title">Popular Picks</h2>
+    <div id="productGrid" class="product-grid"></div>
+  </main>
+
+  <!-- CART PANEL -->
+  <aside class="cart-panel" id="cartPanel">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button id="closeCart">✖</button>
+    </div>
+
+    <div id="cartItems" class="cart-items"></div>
+
+    <div class="cart-footer">
+      <p>Total: <strong id="cartTotal">KSh 0</strong></p>
+      <button class="checkout-btn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <div id="overlay"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
